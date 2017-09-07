@@ -3,4 +3,4 @@ NEU Vision Gear 2.0 is a head-like robot which is capable to use its 3D vision t
 
 The body of NVG is manufactured with SLA 3D printing, which produces fine surface and accuracy. One Orbbec Astra S 3D sensor, one Arduino Mega 2560, one mic and two servos were intergraded into the body, which was functionalized by these parts.  
 
-
+![Interior](https://github.com/DrawZeroPoint/drv_package_v2/blob/master/supplements/figures/interior.JPG)
