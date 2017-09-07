@@ -10,4 +10,4 @@ Q2. What do we need to run the code?
 A2. Certain hardware will make life easier to run the code, we offer a list of hardware we use, please refer [here](https://github.com/DrawZeroPoint/drv_package_v2/wiki/Hardware). However, you can also build your own system following the list, most of the equipment we use can be bought from the internet. As for the software, refer the readme is OK.  
 
 Q3. What license do we use?  
-A3. We use the MIT license for the program. For detail, refer https://www.tldrlegal.com/l/mit
+A3. We use the MIT license for the code. For detail, refer https://www.tldrlegal.com/l/mit. As for the figures and descriptions in this wiki, please contact zhipengdongneu@gmail.com first.
